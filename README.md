@@ -1,7 +1,5 @@
 # orda-server
 
-<a href="https://ironbee.ai/?utm_source=github&utm_medium=badge&utm_campaign=opensource&utm_content=orda-oss/server"><img src="https://console.ironbee.dev/badges/sponsored-by-ironbee.svg" alt="Sponsored by IronBee" width="30" height="8"></a>
-
 Self-hosted communication server for [Orda](https://joinorda.com). Handles real-time messaging, voice/video signaling, channels, members, and server management.
 
 Part of a three-tier architecture:
@@ -31,3 +29,5 @@ In the meantime, the best way to support the project is to use it, report bugs, 
 ## License
 
 [GNU Affero General Public License v3.0](LICENSE)
+
+[![Sponsored by IronBee](https://console.ironbee.dev/badges/sponsored-by-ironbee.svg)](https://ironbee.ai/?utm_source=github&utm_medium=badge&utm_campaign=opensource&utm_content=orda-oss/server)
