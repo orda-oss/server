@@ -1,5 +1,7 @@
 # orda-server
 
+[![Sponsored by IronBee](https://console.ironbee.dev/badges/sponsored-by-ironbee.svg)](https://ironbee.ai/?utm_source=github&utm_medium=badge&utm_campaign=opensource&utm_content=orda-oss/server)
+
 Self-hosted communication server for [Orda](https://joinorda.com). Handles real-time messaging, voice/video signaling, channels, members, and server management.
 
 Part of a three-tier architecture:
