@@ -1,10 +1,6 @@
 # orda-server
 
-<details><summary>Sponsors</summary>
-
-[![Sponsored by IronBee](https://console.ironbee.dev/badges/sponsored-by-ironbee.svg)](https://ironbee.ai/?utm_source=github&utm_medium=badge&utm_campaign=opensource&utm_content=orda-oss/server)
-
-</details>
+<a href="https://ironbee.ai/?utm_source=github&utm_medium=badge&utm_campaign=opensource&utm_content=orda-oss/server"><img src="https://console.ironbee.dev/badges/sponsored-by-ironbee.svg" alt="Sponsored by IronBee" width="30" height="8"></a>
 
 Self-hosted communication server for [Orda](https://joinorda.com). Handles real-time messaging, voice/video signaling, channels, members, and server management.
 
